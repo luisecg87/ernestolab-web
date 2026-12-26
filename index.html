@@ -168,6 +168,19 @@ h1,h2,h3{text-wrap:balance}
 .region-btn.active{background:rgba(16,185,129,0.16);color:#6ee7b7;border-color:rgba(16,185,129,0.4)}
 .region-note{margin-top:14px;padding:10px 12px;border-radius:10px;font-size:13.5px;line-height:1.55;color:#e2e8f0}
 
+/* ErnestoLab: consentimiento opcional para medición */
+#el-analytics-banner[hidden]{display:none!important}
+#el-analytics-banner{position:fixed;z-index:120;left:16px;right:16px;bottom:16px;margin:auto;max-width:760px;max-height:calc(100dvh - 32px);overflow:auto;padding:20px;border:1px solid #334155;border-radius:20px;background:#0d121b;color:#e2e8f0;box-shadow:0 12px 50px #000b;font-size:14px;line-height:1.55}
+#el-analytics-banner h2{margin:0 0 8px;font-size:18px;color:#fff}
+#el-analytics-banner p{margin:0 0 10px}
+#el-analytics-banner details{margin:8px 0 12px}
+#el-analytics-banner summary{cursor:pointer;color:#a7f3d0}
+#el-analytics-banner details a{text-decoration:underline}
+#el-analytics-banner .el-consent-actions{display:flex;flex-wrap:wrap;gap:10px}
+#el-analytics-banner .el-consent-actions button{flex:1 1 190px;min-height:44px;border:1px solid #64748b;border-radius:10px;background:#1e293b;color:#f8fafc;padding:10px 14px;font:inherit;font-weight:650;cursor:pointer}
+#el-analytics-banner .el-consent-actions button:hover{background:#334155}
+#el-analytics-settings{border:0;background:transparent;padding:0;color:#cbd5e1;font:inherit;cursor:pointer;text-decoration:underline}
+@media(max-width:480px){#el-analytics-banner{left:10px;right:10px;bottom:10px;padding:15px}}
 </style>
 <meta name="google-site-verification" content="fQZLUyuOG9aCR6hSGEpHnk4qYqFnF4zqdE7c8B228Js" />
 </head>
@@ -329,7 +342,7 @@ h1,h2,h3{text-wrap:balance}
               <div style="font-size:12px;color:#8b97aa;font-family:'JetBrains Mono',monospace">IMPLANTACIÓN LLAVE EN MANO</div>
               <div id="price-agenda" style="font-size:22px;font-weight:800;color:#fff;margin-top:2px">Desde 900 € <span style="font-size:13px;font-weight:500;color:#94a3b8">+ 120 €/mes</span></div>
             </div>
-            <a href="mailto:hola@ernestolab.com?subject=Demo%20Sistema%20Agenda%20Llena%20(Cl%C3%ADnica)" class="btn-sprint" style="padding:13px 22px;border-radius:12px;background:#10b981;color:#08090b;font-weight:700;font-size:14px">Solicitar demo de 40 s →</a>
+            <a data-el-offer="agenda_llena" href="mailto:hola@ernestolab.com?subject=Demo%20Sistema%20Agenda%20Llena%20(Cl%C3%ADnica)" class="btn-sprint" style="padding:13px 22px;border-radius:12px;background:#10b981;color:#08090b;font-weight:700;font-size:14px">Solicitar demo de 40 s →</a>
           </div>
         </div>
       </div>
@@ -365,7 +378,7 @@ h1,h2,h3{text-wrap:balance}
               <div style="font-size:12px;color:#8b97aa;font-family:'JetBrains Mono',monospace">IMPLANTACIÓN COMPLETA</div>
               <div id="price-pantalla" style="font-size:22px;font-weight:800;color:#fff;margin-top:2px">Desde 700 € <span style="font-size:13px;font-weight:500;color:#94a3b8">+ 80 €/mes</span></div>
             </div>
-            <a href="mailto:hola@ernestolab.com?subject=Diagn%C3%B3stico%20Tu%20Negocio%20en%20una%20Pantalla" class="btn-glass" style="padding:13px 22px;border-radius:12px;border:1px solid rgba(148,163,184,0.45);background:rgba(148,163,184,0.12);color:#fff;font-weight:700;font-size:14px">Ver demo del panel →</a>
+            <a data-el-offer="negocio_pantalla" href="mailto:hola@ernestolab.com?subject=Diagn%C3%B3stico%20Tu%20Negocio%20en%20una%20Pantalla" class="btn-glass" style="padding:13px 22px;border-radius:12px;border:1px solid rgba(148,163,184,0.45);background:rgba(148,163,184,0.12);color:#fff;font-weight:700;font-size:14px">Ver demo del panel →</a>
           </div>
         </div>
       </div>
@@ -630,7 +643,7 @@ h1,h2,h3{text-wrap:balance}
       <h2 style="margin:20px auto 0;max-width:820px;font-size:clamp(30px,4.5vw,56px);line-height:1.06;letter-spacing:-0.035em;font-weight:800;color:#fff">Hablemos de números y resultados.</h2>
       <p style="margin:18px auto 0;max-width:600px;font-size:16px;line-height:1.6">Elige tu vía directa de contacto según lo que necesites resolver esta semana:</p>
       <div style="margin-top:32px;display:flex;flex-wrap:wrap;justify-content:center;gap:14px">
-        <a href="mailto:hola@ernestolab.com?subject=Auditor%C3%ADa%20Automatizaci%C3%B3n%20Pyme%20/%20Cl%C3%ADnica" class="mag-btn" style="position:relative;display:inline-flex;border-radius:999px;padding:1.5px;overflow:hidden;box-shadow:0 8px 24px -8px rgba(0,0,0,.7);color:#fff">
+        <a data-el-offer="consulta_general" href="mailto:hola@ernestolab.com?subject=Auditor%C3%ADa%20Automatizaci%C3%B3n%20Pyme%20/%20Cl%C3%ADnica" class="mag-btn" style="position:relative;display:inline-flex;border-radius:999px;padding:1.5px;overflow:hidden;box-shadow:0 8px 24px -8px rgba(0,0,0,.7);color:#fff">
           <span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,185,129,.75),rgba(16,185,129,.18))"></span>
           <span style="position:relative;display:flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;background:linear-gradient(180deg,#0b1a14,#06100c);font-weight:700;font-size:14.5px;color:#fff">Quiero automatizar mi clínica o negocio <span style="color:#10b981">→</span></span>
         </a>
@@ -652,6 +665,7 @@ h1,h2,h3{text-wrap:balance}
     <div style="margin-top:24px;padding-top:18px;border-top:1px solid rgba(255,255,255,0.06);font-family:'JetBrains Mono',monospace;font-size:12px;color:#8b97aa;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px">
       <span>© 2026 ernestolab.com</span>
       <span>Madrid · Remote · EU</span>
+      <button id="el-analytics-settings" type="button" aria-controls="el-analytics-banner">Cookies y analítica</button>
     </div>
   </div>
 </footer>
@@ -1053,6 +1067,149 @@ void main(){
 })();
 
 setTimeout(() => runScenario(0), 400);
+</script>
+<!-- GA4: consentimiento explícito; no se carga Google Analytics antes de aceptar. -->
+<aside id="el-analytics-banner" hidden aria-labelledby="el-analytics-title">
+  <h2 id="el-analytics-title" tabindex="-1">Cookies de analítica</h2>
+  <p>ErnestoLab usa Google Analytics 4, solo con tu autorización, para conocer qué páginas y ofertas interesan y mejorar la web. Puedes rechazar la medición sin perder ninguna funcionalidad.</p>
+  <details>
+    <summary>Más información sobre la medición</summary>
+    <p>Responsable: ErnestoLab (Luis Ernesto Contreras Guerra; <a href="mailto:hola@ernestolab.com">hola@ernestolab.com</a>). Medimos páginas consultadas, información técnica y clics en ofertas. No enviamos nombres, correos ni contenido de mensajes mediante estos eventos. Google presta el servicio de analítica; consulta sus <a href="https://policies.google.com/privacy?hl=es" target="_blank" rel="noopener noreferrer">condiciones de privacidad</a>. La preferencia y las cookies de medición se conservan hasta 180 días. Puedes retirar tu autorización en cualquier momento mediante «Cookies y analítica» al pie de la web.</p>
+  </details>
+  <div class="el-consent-actions">
+    <button id="el-analytics-reject" type="button">Rechazar analítica</button>
+    <button id="el-analytics-accept" type="button">Aceptar analítica</button>
+  </div>
+</aside>
+<script id="el-analytics-script">
+(() => {
+  'use strict';
+  const ID = 'G-DKD3LB554H';
+  const KEY = 'ernestolab.analytics.v1';
+  const DAY = 864e5;
+  const MAX_AGE = 180 * DAY;
+  const PROD = location.protocol === 'https:' && ['ernestolab.com', 'www.ernestolab.com'].includes(location.hostname);
+  const banner = document.getElementById('el-analytics-banner');
+  const settings = document.getElementById('el-analytics-settings');
+  const title = document.getElementById('el-analytics-title');
+  let choice = null, started = false, focusReturn = false, tag;
+  window['ga-disable-' + ID] = true;
+
+  function readChoice() {
+    try {
+      const item = JSON.parse(localStorage.getItem(KEY));
+      if (item && ['accepted','rejected'].includes(item.value) && Number.isFinite(item.at) &&
+          item.at <= Date.now() && Date.now() - item.at < MAX_AGE) return item.value;
+    } catch (e) {}
+    return null;
+  }
+  function storeChoice(value) {
+    try { localStorage.setItem(KEY, JSON.stringify({value, at: Date.now()})); } catch (e) {}
+  }
+  // Limit URL context to known public routes and referring origin, never user query strings or hashes.
+  const path = location.pathname.replace(/\/+$/, '').toLowerCase() || '/';
+  const knownPaths = ['/', '/automatizaciones', '/latam', '/proyectos', '/sobre-mi'];
+  const context = {
+    page_location: 'https://www.ernestolab.com' + (knownPaths.includes(path) ? path : '/'),
+    page_title: 'ERNESTOLAB · Automatización de Procesos e IA Aplicada',
+    page_referrer: ''
+  };
+  try {
+    const ref = new URL(document.referrer);
+    if (['https:','http:'].includes(ref.protocol)) context.page_referrer = ref.origin + '/';
+  } catch (e) {}
+
+  function start() {
+    if (!PROD || started || choice !== 'accepted') return;
+    started = true;
+    window['ga-disable-' + ID] = false;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    const denied = {analytics_storage:'denied', ad_storage:'denied', ad_user_data:'denied', ad_personalization:'denied'};
+    window.gtag('consent', 'default', denied);
+    window.gtag('consent', 'update', {...denied, analytics_storage:'granted'});
+    window.gtag('set', 'url_passthrough', false);
+    window.gtag('set', context);
+    window.gtag('js', new Date());
+    window.gtag('config', ID, {
+      ...context,
+      send_page_view:false,
+      allow_google_signals:false,
+      allow_ad_personalization_signals:false,
+      cookie_prefix:'elanalytics',
+      cookie_domain:'none',
+      cookie_expires:MAX_AGE / 1000,
+      cookie_update:false,
+      cookie_flags:'SameSite=Lax;Secure'
+    });
+    // Exactly one explicit page_view per consented document load.
+    // Disable history changes/enhanced measurement in the GA4 web stream before publication.
+    window.gtag('event', 'page_view', {...context, send_to:ID});
+    tag = document.createElement('script');
+    tag.async = true;
+    tag.referrerPolicy = 'no-referrer';
+    tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID;
+    document.head.appendChild(tag);
+  }
+  function deleteMeasurementCookies() {
+    try {
+      document.cookie.split(';').map(part => part.trim().split('=')[0]).filter(
+        name => /^(?:_?elanalytics_)/.test(name)
+      ).forEach(name => {
+        document.cookie = name + '=; Max-Age=0; Path=/; SameSite=Lax; Secure';
+      });
+    } catch (e) {}
+  }
+  function stop() {
+    // No consent-update pings after withdrawal; disable destination immediately,
+    // delete its dedicated cookies, and reload without loading the third-party tag.
+    window['ga-disable-' + ID] = true;
+    deleteMeasurementCookies();
+    if (started) {
+      if (tag) tag.remove();
+      window.location.reload();
+    }
+  }
+  function closeBanner() {
+    banner.hidden = true;
+    if (focusReturn) { settings.focus(); focusReturn = false; }
+  }
+  function choose(value) {
+    choice = value;
+    storeChoice(value);
+    closeBanner();
+    if (value === 'accepted') start(); else stop();
+  }
+  document.getElementById('el-analytics-accept').addEventListener('click', () => choose('accepted'));
+  document.getElementById('el-analytics-reject').addEventListener('click', () => choose('rejected'));
+  settings.addEventListener('click', () => {
+    focusReturn = true;
+    banner.hidden = false;
+    title.focus();
+  });
+  document.addEventListener('click', event => {
+    if (choice !== 'accepted' || !started || window['ga-disable-' + ID]) return;
+    const link = event.target instanceof Element && event.target.closest('a[data-el-offer]');
+    if (!link || !['agenda_llena','negocio_pantalla','consulta_general'].includes(link.dataset.elOffer)) return;
+    const region = document.getElementById('region-latam').getAttribute('aria-pressed') === 'true' ? 'latam' : 'es';
+    const audience = ['pymes','corp'].find(v => document.getElementById('mode-' + v).classList.contains('active')) || 'all';
+    window.gtag('event', 'offer_click', {...context, send_to:ID, offer_id:link.dataset.elOffer, region_market:region, audience_mode:audience});
+    // Leave the original mailto navigation untouched; this is interest, not a submitted lead.
+  }, true);
+
+  function syncChoice() {
+    const next = readChoice();
+    if (next === choice) return;
+    choice = next;
+    banner.hidden = next !== null;
+    if (next === 'accepted') start(); else stop();
+  }
+  window.addEventListener('storage', event => { if (event.key === KEY || event.key === null) syncChoice(); });
+  window.addEventListener('pageshow', event => { if (event.persisted) syncChoice(); });
+  choice = readChoice();
+  banner.hidden = choice !== null;
+  if (choice === 'accepted') start(); else deleteMeasurementCookies();
+})();
 </script>
 </body>
 </html>
