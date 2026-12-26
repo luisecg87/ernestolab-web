@@ -30,4 +30,12 @@
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://www.ernestolab.com/blog</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://www.ernestolab.com/blog/5-indicadores-control-pyme.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
 </urlset>

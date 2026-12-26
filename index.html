@@ -132,7 +132,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 .nav-links{display:flex;gap:4px;font-size:12.5px;font-weight:500;font-family:'JetBrains Mono',monospace}
 .nav-links a{padding:8px 12px;border-radius:999px;color:#94a3b8}
 .nav-links a:hover{color:#fff;background:rgba(255,255,255,0.07)}
-@media(max-width:960px){.nav-links{display:none}}
+@media(max-width:1050px){.nav-links{display:none}}
 
 .btn-cta-nav:hover{background:#10b981 !important;color:#08090b !important}
 .btn-glass:hover{background:rgba(255,255,255,0.08) !important;border-color:rgba(255,255,255,0.28) !important;color:#fff !important;transform:translateY(-2px)}
@@ -159,7 +159,7 @@ input[type=range]:focus-visible{outline-offset:6px}
 p,li{text-wrap:pretty}
 h1,h2,h3{text-wrap:balance}
 .nav-toggle{display:none;align-items:center;gap:6px;padding:9px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:transparent;color:#e2e8f0;font:600 13px 'Schibsted Grotesk',sans-serif;cursor:pointer}
-@media(max-width:960px){.nav-toggle{display:inline-flex}.nav-links.open{display:flex;position:absolute;top:calc(100% + 8px);left:0;right:0;flex-direction:column;padding:8px;border-radius:18px;border:1px solid rgba(255,255,255,.1);background:#0d0f13;box-shadow:0 18px 40px -12px rgba(0,0,0,.8)}.nav-links.open a{padding:12px 14px;font-size:14px}}
+@media(max-width:1050px){.nav-toggle{display:inline-flex}.nav-links.open{display:flex;position:absolute;top:calc(100% + 8px);left:0;right:0;flex-direction:column;padding:8px;border-radius:18px;border:1px solid rgba(255,255,255,.1);background:#0d0f13;box-shadow:0 18px 40px -12px rgba(0,0,0,.8)}.nav-links.open a{padding:12px 14px;font-size:14px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none !important;transition:none !important;scroll-behavior:auto !important}.js [data-reveal]{opacity:1;transform:none}}
 #hero-canvas.shader-fallback{background:radial-gradient(60% 70% at 70% 45%,rgba(16,185,129,.18),transparent 70%),#08090b}
 .region-switch{display:inline-flex;flex-wrap:wrap;padding:4px;border-radius:12px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);gap:4px}
@@ -199,6 +199,7 @@ h1,h2,h3{text-wrap:balance}
       <a href="#automatizaciones" onclick="navigateRoute('automatizaciones')">/automatizaciones</a>
       <a href="#proyectos" onclick="navigateRoute('proyectos')">/proyectos</a>
       <a href="#arsenal">/arsenal</a>
+      <a href="/blog">/blog</a>
       <a href="#sobre-mi" onclick="navigateRoute('sobre-mi')">/sobre-mi</a>
       <a href="https://github.com/luisecg87" target="_blank" rel="noopener">GitHub ↗</a>
     </div>
@@ -665,6 +666,7 @@ h1,h2,h3{text-wrap:balance}
     <div style="margin-top:24px;padding-top:18px;border-top:1px solid rgba(255,255,255,0.06);font-family:'JetBrains Mono',monospace;font-size:12px;color:#8b97aa;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px">
       <span>© 2026 ernestolab.com</span>
       <span>Madrid · Remote · EU</span>
+      <a href="/blog" style="color:#cbd5e1">Blog</a>
       <button id="el-analytics-settings" type="button" aria-controls="el-analytics-banner">Cookies y analítica</button>
     </div>
   </div>
