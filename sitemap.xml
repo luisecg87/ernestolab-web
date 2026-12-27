@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.ernestolab.com/</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -40,6 +40,10 @@
   </url>
   <url>
     <loc>https://www.ernestolab.com/blog/automatizar-informe-semanal-excel-power-automate.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://www.ernestolab.com/demo-panel</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
 </urlset>

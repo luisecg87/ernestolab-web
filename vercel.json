@@ -21,6 +21,10 @@
     {
       "source": "/blog",
       "destination": "/blog.html"
+    },
+    {
+      "source": "/demo-panel",
+      "destination": "/demo-panel.html"
     }
   ],
   "headers": [

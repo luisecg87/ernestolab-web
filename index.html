@@ -132,7 +132,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 .nav-links{display:flex;gap:4px;font-size:12.5px;font-weight:500;font-family:'JetBrains Mono',monospace}
 .nav-links a{padding:8px 12px;border-radius:999px;color:#94a3b8}
 .nav-links a:hover{color:#fff;background:rgba(255,255,255,0.07)}
-@media(max-width:1050px){.nav-links{display:none}}
+@media(max-width:1150px){.nav-links{display:none}}
 
 .btn-cta-nav:hover{background:#10b981 !important;color:#08090b !important}
 .btn-glass:hover{background:rgba(255,255,255,0.08) !important;border-color:rgba(255,255,255,0.28) !important;color:#fff !important;transform:translateY(-2px)}
@@ -159,7 +159,7 @@ input[type=range]:focus-visible{outline-offset:6px}
 p,li{text-wrap:pretty}
 h1,h2,h3{text-wrap:balance}
 .nav-toggle{display:none;align-items:center;gap:6px;padding:9px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:transparent;color:#e2e8f0;font:600 13px 'Schibsted Grotesk',sans-serif;cursor:pointer}
-@media(max-width:1050px){.nav-toggle{display:inline-flex}.nav-links.open{display:flex;position:absolute;top:calc(100% + 8px);left:0;right:0;flex-direction:column;padding:8px;border-radius:18px;border:1px solid rgba(255,255,255,.1);background:#0d0f13;box-shadow:0 18px 40px -12px rgba(0,0,0,.8)}.nav-links.open a{padding:12px 14px;font-size:14px}}
+@media(max-width:1150px){.nav-toggle{display:inline-flex}.nav-links.open{display:flex;position:absolute;top:calc(100% + 8px);left:0;right:0;flex-direction:column;padding:8px;border-radius:18px;border:1px solid rgba(255,255,255,.1);background:#0d0f13;box-shadow:0 18px 40px -12px rgba(0,0,0,.8)}.nav-links.open a{padding:12px 14px;font-size:14px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none !important;transition:none !important;scroll-behavior:auto !important}.js [data-reveal]{opacity:1;transform:none}}
 #hero-canvas.shader-fallback{background:radial-gradient(60% 70% at 70% 45%,rgba(16,185,129,.18),transparent 70%),#08090b}
 .region-switch{display:inline-flex;flex-wrap:wrap;padding:4px;border-radius:12px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);gap:4px}
@@ -200,6 +200,7 @@ h1,h2,h3{text-wrap:balance}
       <a href="#proyectos" onclick="navigateRoute('proyectos')">/proyectos</a>
       <a href="#arsenal">/arsenal</a>
       <a href="/blog">/blog</a>
+      <a href="/demo-panel">/demo</a>
       <a href="#sobre-mi" onclick="navigateRoute('sobre-mi')">/sobre-mi</a>
       <a href="https://github.com/luisecg87" target="_blank" rel="noopener">GitHub ↗</a>
     </div>
@@ -379,7 +380,7 @@ h1,h2,h3{text-wrap:balance}
               <div style="font-size:12px;color:#8b97aa;font-family:'JetBrains Mono',monospace">IMPLANTACIÓN COMPLETA</div>
               <div id="price-pantalla" style="font-size:22px;font-weight:800;color:#fff;margin-top:2px">Desde 700 € <span style="font-size:13px;font-weight:500;color:#94a3b8">+ 80 €/mes</span></div>
             </div>
-            <a data-el-offer="negocio_pantalla" href="mailto:hola@ernestolab.com?subject=Diagn%C3%B3stico%20Tu%20Negocio%20en%20una%20Pantalla" class="btn-glass" style="padding:13px 22px;border-radius:12px;border:1px solid rgba(148,163,184,0.45);background:rgba(148,163,184,0.12);color:#fff;font-weight:700;font-size:14px">Ver demo del panel →</a>
+            <div style="display:flex;flex-direction:column;align-items:flex-start;gap:8px"><a href="/demo-panel" class="btn-glass" style="padding:13px 22px;border-radius:12px;border:1px solid rgba(110,231,183,0.5);background:rgba(16,185,129,0.15);color:#a7f3d0;font-weight:700;font-size:14px">Probar demo interactiva →</a><a data-el-offer="negocio_pantalla" href="mailto:hola@ernestolab.com?subject=Diagn%C3%B3stico%20Tu%20Negocio%20en%20una%20Pantalla" style="color:#cbd5e1;font-size:12px;text-decoration:underline">Solicitar diagnóstico</a></div>
           </div>
         </div>
       </div>
@@ -667,6 +668,7 @@ h1,h2,h3{text-wrap:balance}
       <span>© 2026 ernestolab.com</span>
       <span>Madrid · Remote · EU</span>
       <a href="/blog" style="color:#cbd5e1">Blog</a>
+      <a href="/demo-panel" style="color:#cbd5e1">Demo interactiva</a>
       <button id="el-analytics-settings" type="button" aria-controls="el-analytics-banner">Cookies y analítica</button>
     </div>
   </div>
